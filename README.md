@@ -1,4 +1,4 @@
-# jideokchoi.github.io
+# jideokchoi2.github.io
 
 **최진성 포트폴리오** — 사랑으로 학생을 품기 위해 도약하는 교사, 최진성의 개인 포트폴리오 사이트입니다.
 
